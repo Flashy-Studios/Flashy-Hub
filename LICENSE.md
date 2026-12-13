@@ -38,6 +38,7 @@ For written permission to use any protected material, contact:
 
 **Flashy Studios**  
 **Discord:** https://discord.gg/7SC5FDyJkn
+**Contact Email:** FlashyStudios@proton.me (Will take 0-365 business days)
 
 ---
 
